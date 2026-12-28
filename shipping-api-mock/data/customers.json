@@ -1,0 +1,74 @@
+[
+  {
+    "customer_id": "CUST-0001",
+    "name": "Ahmed Ali",
+    "city": "Riyadh",
+    "phone": "+966595822412"
+  },
+  {
+    "customer_id": "CUST-0002",
+    "name": "Sara Mohammed",
+    "city": "Jeddah",
+    "phone": "+966524942603"
+  },
+  {
+    "customer_id": "CUST-0003",
+    "name": "Khaled Hassan",
+    "city": "Dammam",
+    "phone": "+966513356886"
+  },
+  {
+    "customer_id": "CUST-0004",
+    "name": "Noura Saleh",
+    "city": "Riyadh",
+    "phone": "+966546913810"
+  },
+  {
+    "customer_id": "CUST-0005",
+    "name": "Omar Fahad",
+    "city": "Abha",
+    "phone": "+966542868828"
+  },
+  {
+    "customer_id": "CUST-0006",
+    "name": "Lina Sami",
+    "city": "Madinah",
+    "phone": "+966539958838"
+  },
+  {
+    "customer_id": "CUST-0007",
+    "name": "Yousef Adel",
+    "city": "Jeddah",
+    "phone": "+966528728463"
+  },
+  {
+    "customer_id": "CUST-0008",
+    "name": "Huda Nasser",
+    "city": "Dammam",
+    "phone": "+966523756669"
+  },
+  {
+    "customer_id": "CUST-0009",
+    "name": "Majed Saeed",
+    "city": "Riyadh",
+    "phone": "+966583197857"
+  },
+  {
+    "customer_id": "CUST-0010",
+    "name": "Reem Abdullah",
+    "city": "Madinah",
+    "phone": "+966521668732"
+  },
+  {
+    "customer_id": "CUST-0011",
+    "name": "Faisal Hamad",
+    "city": "Abha",
+    "phone": "+966589254563"
+  },
+  {
+    "customer_id": "CUST-0012",
+    "name": "Mona Ibrahim",
+    "city": "Jeddah",
+    "phone": "+966566629388"
+  }
+]

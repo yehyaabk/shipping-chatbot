@@ -1,0 +1,137 @@
+[
+  {
+    "return_id": "RET-7012",
+    "shipment_id": "SHP-1012",
+    "branch_id": "BR-004",
+    "branch_name": "Madinah",
+    "reason": "customer_rejected",
+    "created_at": "2026-07-09",
+    "refund_amount": 115.0
+  },
+  {
+    "return_id": "RET-7019",
+    "shipment_id": "SHP-1019",
+    "branch_id": "BR-002",
+    "branch_name": "Jeddah",
+    "reason": "wrong_address",
+    "created_at": "2026-07-14",
+    "refund_amount": 0.0
+  },
+  {
+    "return_id": "RET-7026",
+    "shipment_id": "SHP-1026",
+    "branch_id": "BR-002",
+    "branch_name": "Jeddah",
+    "reason": "delivery_failed",
+    "created_at": "2026-07-10",
+    "refund_amount": 138.0
+  },
+  {
+    "return_id": "RET-7028",
+    "shipment_id": "SHP-1028",
+    "branch_id": "BR-004",
+    "branch_name": "Madinah",
+    "reason": "damaged_item",
+    "created_at": "2026-07-10",
+    "refund_amount": 0.0
+  },
+  {
+    "return_id": "RET-7046",
+    "shipment_id": "SHP-1046",
+    "branch_id": "BR-002",
+    "branch_name": "Jeddah",
+    "reason": "delivery_failed",
+    "created_at": "2026-07-11",
+    "refund_amount": 0.0
+  },
+  {
+    "return_id": "RET-7050",
+    "shipment_id": "SHP-1050",
+    "branch_id": "BR-001",
+    "branch_name": "Riyadh",
+    "reason": "damaged_item",
+    "created_at": "2026-07-06",
+    "refund_amount": 231.0
+  },
+  {
+    "return_id": "RET-7052",
+    "shipment_id": "SHP-1052",
+    "branch_id": "BR-002",
+    "branch_name": "Jeddah",
+    "reason": "damaged_item",
+    "created_at": "2026-07-15",
+    "refund_amount": 336.0
+  },
+  {
+    "return_id": "RET-7054",
+    "shipment_id": "SHP-1054",
+    "branch_id": "BR-002",
+    "branch_name": "Jeddah",
+    "reason": "damaged_item",
+    "created_at": "2026-07-16",
+    "refund_amount": 88.0
+  },
+  {
+    "return_id": "RET-7056",
+    "shipment_id": "SHP-1056",
+    "branch_id": "BR-001",
+    "branch_name": "Riyadh",
+    "reason": "customer_rejected",
+    "created_at": "2026-07-18",
+    "refund_amount": 0.0
+  },
+  {
+    "return_id": "RET-7058",
+    "shipment_id": "SHP-1058",
+    "branch_id": "BR-004",
+    "branch_name": "Madinah",
+    "reason": "delivery_failed",
+    "created_at": "2026-07-15",
+    "refund_amount": 0.0
+  },
+  {
+    "return_id": "RET-7061",
+    "shipment_id": "SHP-1061",
+    "branch_id": "BR-002",
+    "branch_name": "Jeddah",
+    "reason": "delivery_failed",
+    "created_at": "2026-07-16",
+    "refund_amount": 154.0
+  },
+  {
+    "return_id": "RET-7062",
+    "shipment_id": "SHP-1062",
+    "branch_id": "BR-002",
+    "branch_name": "Jeddah",
+    "reason": "damaged_item",
+    "created_at": "2026-07-18",
+    "refund_amount": 0.0
+  },
+  {
+    "return_id": "RET-7066",
+    "shipment_id": "SHP-1066",
+    "branch_id": "BR-004",
+    "branch_name": "Madinah",
+    "reason": "damaged_item",
+    "created_at": "2026-07-06",
+    "refund_amount": 0.0
+  },
+  {
+    "return_id": "RET-7074",
+    "shipment_id": "SHP-1074",
+    "branch_id": "BR-003",
+    "branch_name": "Dammam",
+    "reason": "delivery_failed",
+    "created_at": "2026-07-16",
+    "refund_amount": 0.0
+  },
+  {
+    "return_id": "RET-7076",
+    "shipment_id": "SHP-1076",
+    "branch_id": "BR-005",
+    "branch_name": "Abha",
+    "reason": "damaged_item",
+    "created_at": "2026-07-09",
+    "refund_amount": 0.0
+  }
+]

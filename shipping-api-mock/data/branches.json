@@ -1,0 +1,32 @@
+[
+  {
+    "branch_id": "BR-001",
+    "name": "Riyadh",
+    "city": "Riyadh",
+    "manager": "Fahad Al-Qahtani"
+  },
+  {
+    "branch_id": "BR-002",
+    "name": "Jeddah",
+    "city": "Jeddah",
+    "manager": "Sara Al-Harbi"
+  },
+  {
+    "branch_id": "BR-003",
+    "name": "Dammam",
+    "city": "Dammam",
+    "manager": "Nasser Al-Dossari"
+  },
+  {
+    "branch_id": "BR-004",
+    "name": "Madinah",
+    "city": "Madinah",
+    "manager": "Maha Al-Otaibi"
+  },
+  {
+    "branch_id": "BR-005",
+    "name": "Abha",
+    "city": "Abha",
+    "manager": "Omar Al-Zahrani"
+  }
+]

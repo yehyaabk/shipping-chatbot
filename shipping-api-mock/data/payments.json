@@ -1,0 +1,622 @@
+[
+  {
+    "payment_id": "PAY-5001",
+    "shipment_id": "SHP-1001",
+    "branch_id": "BR-001",
+    "branch_name": "Riyadh",
+    "amount": 58.0,
+    "method": "wallet",
+    "status": "paid",
+    "paid_at": "2026-07-07"
+  },
+  {
+    "payment_id": "PAY-5002",
+    "shipment_id": "SHP-1002",
+    "branch_id": "BR-005",
+    "branch_name": "Abha",
+    "amount": 48.0,
+    "method": "card",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5003",
+    "shipment_id": "SHP-1003",
+    "branch_id": "BR-003",
+    "branch_name": "Dammam",
+    "amount": 97.0,
+    "method": "cash",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5006",
+    "shipment_id": "SHP-1006",
+    "branch_id": "BR-001",
+    "branch_name": "Riyadh",
+    "amount": 85.0,
+    "method": "card",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5007",
+    "shipment_id": "SHP-1007",
+    "branch_id": "BR-003",
+    "branch_name": "Dammam",
+    "amount": 226.0,
+    "method": "wallet",
+    "status": "refunded",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5008",
+    "shipment_id": "SHP-1008",
+    "branch_id": "BR-001",
+    "branch_name": "Riyadh",
+    "amount": 128.0,
+    "method": "card",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5009",
+    "shipment_id": "SHP-1009",
+    "branch_id": "BR-005",
+    "branch_name": "Abha",
+    "amount": 162.0,
+    "method": "card",
+    "status": "pending",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5011",
+    "shipment_id": "SHP-1011",
+    "branch_id": "BR-004",
+    "branch_name": "Madinah",
+    "amount": 332.0,
+    "method": "wallet",
+    "status": "refunded",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5012",
+    "shipment_id": "SHP-1012",
+    "branch_id": "BR-004",
+    "branch_name": "Madinah",
+    "amount": 115.0,
+    "method": "cash",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5013",
+    "shipment_id": "SHP-1013",
+    "branch_id": "BR-004",
+    "branch_name": "Madinah",
+    "amount": 284.0,
+    "method": "wallet",
+    "status": "paid",
+    "paid_at": "2026-07-12"
+  },
+  {
+    "payment_id": "PAY-5014",
+    "shipment_id": "SHP-1014",
+    "branch_id": "BR-001",
+    "branch_name": "Riyadh",
+    "amount": 219.0,
+    "method": "card",
+    "status": "paid",
+    "paid_at": "2026-07-15"
+  },
+  {
+    "payment_id": "PAY-5015",
+    "shipment_id": "SHP-1015",
+    "branch_id": "BR-002",
+    "branch_name": "Jeddah",
+    "amount": 136.0,
+    "method": "wallet",
+    "status": "paid",
+    "paid_at": "2026-07-16"
+  },
+  {
+    "payment_id": "PAY-5017",
+    "shipment_id": "SHP-1017",
+    "branch_id": "BR-005",
+    "branch_name": "Abha",
+    "amount": 54.0,
+    "method": "card",
+    "status": "paid",
+    "paid_at": "2026-07-13"
+  },
+  {
+    "payment_id": "PAY-5018",
+    "shipment_id": "SHP-1018",
+    "branch_id": "BR-002",
+    "branch_name": "Jeddah",
+    "amount": 88.0,
+    "method": "wallet",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5019",
+    "shipment_id": "SHP-1019",
+    "branch_id": "BR-002",
+    "branch_name": "Jeddah",
+    "amount": 180.0,
+    "method": "cash",
+    "status": "pending",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5020",
+    "shipment_id": "SHP-1020",
+    "branch_id": "BR-004",
+    "branch_name": "Madinah",
+    "amount": 106.0,
+    "method": "card",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5022",
+    "shipment_id": "SHP-1022",
+    "branch_id": "BR-002",
+    "branch_name": "Jeddah",
+    "amount": 308.0,
+    "method": "wallet",
+    "status": "paid",
+    "paid_at": "2026-07-17"
+  },
+  {
+    "payment_id": "PAY-5024",
+    "shipment_id": "SHP-1024",
+    "branch_id": "BR-002",
+    "branch_name": "Jeddah",
+    "amount": 261.0,
+    "method": "wallet",
+    "status": "paid",
+    "paid_at": "2026-07-15"
+  },
+  {
+    "payment_id": "PAY-5025",
+    "shipment_id": "SHP-1025",
+    "branch_id": "BR-001",
+    "branch_name": "Riyadh",
+    "amount": 218.0,
+    "method": "cash",
+    "status": "paid",
+    "paid_at": "2026-07-06"
+  },
+  {
+    "payment_id": "PAY-5026",
+    "shipment_id": "SHP-1026",
+    "branch_id": "BR-002",
+    "branch_name": "Jeddah",
+    "amount": 138.0,
+    "method": "cash",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5028",
+    "shipment_id": "SHP-1028",
+    "branch_id": "BR-004",
+    "branch_name": "Madinah",
+    "amount": 75.0,
+    "method": "card",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5034",
+    "shipment_id": "SHP-1034",
+    "branch_id": "BR-005",
+    "branch_name": "Abha",
+    "amount": 167.0,
+    "method": "wallet",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5035",
+    "shipment_id": "SHP-1035",
+    "branch_id": "BR-003",
+    "branch_name": "Dammam",
+    "amount": 49.0,
+    "method": "cash",
+    "status": "refunded",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5036",
+    "shipment_id": "SHP-1036",
+    "branch_id": "BR-001",
+    "branch_name": "Riyadh",
+    "amount": 112.0,
+    "method": "cash",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5037",
+    "shipment_id": "SHP-1037",
+    "branch_id": "BR-003",
+    "branch_name": "Dammam",
+    "amount": 315.0,
+    "method": "card",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5038",
+    "shipment_id": "SHP-1038",
+    "branch_id": "BR-001",
+    "branch_name": "Riyadh",
+    "amount": 328.0,
+    "method": "wallet",
+    "status": "pending",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5039",
+    "shipment_id": "SHP-1039",
+    "branch_id": "BR-002",
+    "branch_name": "Jeddah",
+    "amount": 303.0,
+    "method": "cash",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5040",
+    "shipment_id": "SHP-1040",
+    "branch_id": "BR-004",
+    "branch_name": "Madinah",
+    "amount": 179.0,
+    "method": "wallet",
+    "status": "paid",
+    "paid_at": "2026-07-04"
+  },
+  {
+    "payment_id": "PAY-5041",
+    "shipment_id": "SHP-1041",
+    "branch_id": "BR-004",
+    "branch_name": "Madinah",
+    "amount": 121.0,
+    "method": "card",
+    "status": "paid",
+    "paid_at": "2026-07-04"
+  },
+  {
+    "payment_id": "PAY-5042",
+    "shipment_id": "SHP-1042",
+    "branch_id": "BR-005",
+    "branch_name": "Abha",
+    "amount": 66.0,
+    "method": "cash",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5043",
+    "shipment_id": "SHP-1043",
+    "branch_id": "BR-003",
+    "branch_name": "Dammam",
+    "amount": 226.0,
+    "method": "wallet",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5044",
+    "shipment_id": "SHP-1044",
+    "branch_id": "BR-002",
+    "branch_name": "Jeddah",
+    "amount": 256.0,
+    "method": "wallet",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5045",
+    "shipment_id": "SHP-1045",
+    "branch_id": "BR-003",
+    "branch_name": "Dammam",
+    "amount": 100.0,
+    "method": "card",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5046",
+    "shipment_id": "SHP-1046",
+    "branch_id": "BR-002",
+    "branch_name": "Jeddah",
+    "amount": 161.0,
+    "method": "cash",
+    "status": "refunded",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5047",
+    "shipment_id": "SHP-1047",
+    "branch_id": "BR-001",
+    "branch_name": "Riyadh",
+    "amount": 319.0,
+    "method": "card",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5048",
+    "shipment_id": "SHP-1048",
+    "branch_id": "BR-002",
+    "branch_name": "Jeddah",
+    "amount": 350.0,
+    "method": "card",
+    "status": "refunded",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5050",
+    "shipment_id": "SHP-1050",
+    "branch_id": "BR-001",
+    "branch_name": "Riyadh",
+    "amount": 231.0,
+    "method": "card",
+    "status": "refunded",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5051",
+    "shipment_id": "SHP-1051",
+    "branch_id": "BR-003",
+    "branch_name": "Dammam",
+    "amount": 212.0,
+    "method": "cash",
+    "status": "refunded",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5052",
+    "shipment_id": "SHP-1052",
+    "branch_id": "BR-002",
+    "branch_name": "Jeddah",
+    "amount": 336.0,
+    "method": "cash",
+    "status": "refunded",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5054",
+    "shipment_id": "SHP-1054",
+    "branch_id": "BR-002",
+    "branch_name": "Jeddah",
+    "amount": 88.0,
+    "method": "wallet",
+    "status": "refunded",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5055",
+    "shipment_id": "SHP-1055",
+    "branch_id": "BR-003",
+    "branch_name": "Dammam",
+    "amount": 68.0,
+    "method": "wallet",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5056",
+    "shipment_id": "SHP-1056",
+    "branch_id": "BR-001",
+    "branch_name": "Riyadh",
+    "amount": 241.0,
+    "method": "cash",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5058",
+    "shipment_id": "SHP-1058",
+    "branch_id": "BR-004",
+    "branch_name": "Madinah",
+    "amount": 271.0,
+    "method": "wallet",
+    "status": "pending",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5059",
+    "shipment_id": "SHP-1059",
+    "branch_id": "BR-004",
+    "branch_name": "Madinah",
+    "amount": 311.0,
+    "method": "card",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5060",
+    "shipment_id": "SHP-1060",
+    "branch_id": "BR-004",
+    "branch_name": "Madinah",
+    "amount": 216.0,
+    "method": "cash",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5061",
+    "shipment_id": "SHP-1061",
+    "branch_id": "BR-002",
+    "branch_name": "Jeddah",
+    "amount": 154.0,
+    "method": "card",
+    "status": "pending",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5062",
+    "shipment_id": "SHP-1062",
+    "branch_id": "BR-002",
+    "branch_name": "Jeddah",
+    "amount": 339.0,
+    "method": "card",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5064",
+    "shipment_id": "SHP-1064",
+    "branch_id": "BR-004",
+    "branch_name": "Madinah",
+    "amount": 252.0,
+    "method": "cash",
+    "status": "paid",
+    "paid_at": "2026-07-11"
+  },
+  {
+    "payment_id": "PAY-5065",
+    "shipment_id": "SHP-1065",
+    "branch_id": "BR-005",
+    "branch_name": "Abha",
+    "amount": 333.0,
+    "method": "wallet",
+    "status": "paid",
+    "paid_at": "2026-07-20"
+  },
+  {
+    "payment_id": "PAY-5066",
+    "shipment_id": "SHP-1066",
+    "branch_id": "BR-004",
+    "branch_name": "Madinah",
+    "amount": 178.0,
+    "method": "card",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5067",
+    "shipment_id": "SHP-1067",
+    "branch_id": "BR-003",
+    "branch_name": "Dammam",
+    "amount": 285.0,
+    "method": "card",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5068",
+    "shipment_id": "SHP-1068",
+    "branch_id": "BR-002",
+    "branch_name": "Jeddah",
+    "amount": 171.0,
+    "method": "wallet",
+    "status": "paid",
+    "paid_at": "2026-07-14"
+  },
+  {
+    "payment_id": "PAY-5069",
+    "shipment_id": "SHP-1069",
+    "branch_id": "BR-002",
+    "branch_name": "Jeddah",
+    "amount": 333.0,
+    "method": "wallet",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5070",
+    "shipment_id": "SHP-1070",
+    "branch_id": "BR-003",
+    "branch_name": "Dammam",
+    "amount": 128.0,
+    "method": "wallet",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5072",
+    "shipment_id": "SHP-1072",
+    "branch_id": "BR-005",
+    "branch_name": "Abha",
+    "amount": 106.0,
+    "method": "card",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5073",
+    "shipment_id": "SHP-1073",
+    "branch_id": "BR-005",
+    "branch_name": "Abha",
+    "amount": 51.0,
+    "method": "card",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5074",
+    "shipment_id": "SHP-1074",
+    "branch_id": "BR-003",
+    "branch_name": "Dammam",
+    "amount": 267.0,
+    "method": "card",
+    "status": "refunded",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5075",
+    "shipment_id": "SHP-1075",
+    "branch_id": "BR-005",
+    "branch_name": "Abha",
+    "amount": 89.0,
+    "method": "card",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5076",
+    "shipment_id": "SHP-1076",
+    "branch_id": "BR-005",
+    "branch_name": "Abha",
+    "amount": 298.0,
+    "method": "cash",
+    "status": "pending",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5077",
+    "shipment_id": "SHP-1077",
+    "branch_id": "BR-003",
+    "branch_name": "Dammam",
+    "amount": 309.0,
+    "method": "wallet",
+    "status": "paid",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5079",
+    "shipment_id": "SHP-1079",
+    "branch_id": "BR-001",
+    "branch_name": "Riyadh",
+    "amount": 169.0,
+    "method": "card",
+    "status": "pending",
+    "paid_at": null
+  },
+  {
+    "payment_id": "PAY-5080",
+    "shipment_id": "SHP-1080",
+    "branch_id": "BR-005",
+    "branch_name": "Abha",
+    "amount": 225.0,
+    "method": "card",
+    "status": "pending",
+    "paid_at": null
+  }
+]
