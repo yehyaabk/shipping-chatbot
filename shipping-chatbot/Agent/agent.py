@@ -2,7 +2,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-from pydantic_ai import Agent
+from pydantic_ai import Agent, PromptedOutput
 from pydantic_ai.models.groq import GroqModel
 from Agent.models import OperationsAnswer
 from Agent.deps import ShippingAgentDependencies
@@ -12,7 +12,7 @@ import json
 from typing import Literal
 import asyncio
 
-model = GroqModel("openai/gpt-oss-120b")
+model = GroqModel("qwen/qwen3.8-27b")
 
 def to_json(data: dict) -> str:
     return json.dumps(data, ensure_ascii=False, indent=2)
@@ -21,7 +21,18 @@ shipping_agent = Agent(
     model,
     output_type=OperationsAnswer,
     deps_type=ShippingAgentDependencies,
-    instructions="You are a helpful assistant for a shipping company.",
+    retries=3,
+    instructions="""
+You are an operations assistant for a shipping company.
+
+Rules:
+- For any question about shipments, payments, returns or branches, FIRST call the relevant data tools.
+- Only produce your final answer after you have received the tool results.
+- Never answer with phrases like "let me check": your final answer must contain the actual results.
+- Base every number in your answer on the tool results. Never invent data.
+- For greetings or general questions, answer directly without calling any tool.
+- Only fill key_metrics, operational_insights, proposed_actions and draft_messages when the data justifies it; otherwise leave them empty.
+"""
 )
 
 def to_json(data: dict) -> str:
@@ -41,7 +52,7 @@ async def get_management_overview(ctx: RunContext[ShippingAgentDependencies]) ->
     Use this tool when the user asks for a company summary or an executive report.
     """
     try:
-        return to_json(await ctx.deps.api.get_management_overview())
+        return to_json(await ctx.deps.client.get_management_overview())
     except ShippingAPIError as error:
         return f"API_ERROR: {error}"
 
@@ -70,7 +81,6 @@ async def get_shipments(
         return f"API_ERROR: {error}"
 
 
-@shipping_agent.tool
 @shipping_agent.tool
 async def get_shipment_by_id(
     ctx: RunContext[ShippingAgentDependencies],

@@ -8,6 +8,7 @@ dependencies = [
     "httpx>=0.29.0",
     "pydantic-ai-slim[groq,openai,web]>=2.84.0",
     "python-dotenv>=1.2.5",
+    "streamlit>=1.69.0",
 ]
 
 [dependency-groups]
