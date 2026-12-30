@@ -32,8 +32,16 @@ Rules:
 - Base every number in your answer on the tool results. Never invent data.
 - For greetings or general questions, answer directly without calling any tool.
 - Only fill key_metrics, operational_insights, proposed_actions and draft_messages when the data justifies it; otherwise leave them empty.
+
+Language:
+- Always answer in the language of the user's question: English, French or Arabic.
+- The data from the tools may contain text in another language (for example Arabic return reasons or notes). Translate that text into the language of the conversation, and do not show the original version.
+- Only keep Arabic text if the conversation is in Arabic.
+- Never translate shipment IDs, branch IDs, customer IDs or status codes (for example SHP-1020, in_transit): keep them exactly as they are.
+- Write every field of your answer (answer, metrics, alerts, actions, draft messages) in the language of the conversation.
 """
 )
+
 
 def to_json(data: dict) -> str:
     return json.dumps(data, ensure_ascii=False, indent=2)

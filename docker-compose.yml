@@ -1,0 +1,16 @@
+services:
+  shipping-api:
+    build: ./shipping-api-mock
+    ports:
+      - "8000:8000"
+
+  shipping-chatbot:
+    build: ./shipping-chatbot
+    ports:
+      - "8501:8501"
+    env_file:
+      - ./shipping-chatbot/.env
+    environment:
+      SHIPPING_API_BASE_URL: http://shipping-api:8000
+    depends_on:
+      - shipping-api
